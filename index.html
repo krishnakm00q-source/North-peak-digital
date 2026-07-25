@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NorthPeak Digital | Grow Beyond Limits</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div id="progressBar"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container nav">
+            <div class="logo">NorthPeak Digital</div>
+            
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle Menu">
+                ☰
+            </button>
+            
+            <nav id="navMenu">
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#results">Results</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <button id="themeBtn" type="button" aria-label="Toggle Theme">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <span class="badge">Trusted By Growing Businesses</span>
+            <h1>Helping Businesses Scale With Powerful Digital Marketing</h1>
+            <p>We build high-converting websites, run profitable advertising campaigns, and create digital strategies that generate measurable growth.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Book Free Consultation</a>
+                <a href="#pricing" class="btn secondary">View Pricing</a>
+            </div>
+            
+            <div class="stats">
+                <div>
+                    <h2 class="counter" data-target="150">0</h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div>
+                    <h2 class="counter" data-target="98">0</h2>
+                    <p>Client Satisfaction %</p>
+                </div>
+                <div>
+                    <h2 class="counter" data-target="12">0</h2>
+                    <p>Countries Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section hidden" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="section-text">Everything your business needs to grow online.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">🌐</div>
+                    <h3>Website Development</h3>
+                    <p>Fast responsive websites designed for conversions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">📈</div>
+                    <h3>SEO Optimization</h3>
+                    <p>Increase rankings and attract qualified traffic.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🎯</div>
+                    <h3>Google Ads</h3>
+                    <p>Maximize ROI through high-performing campaigns.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">📱</div>
+                    <h3>Social Media</h3>
+                    <p>Grow your audience across every platform.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">✉️</div>
+                    <h3>Email Marketing</h3>
+                    <p>Automated campaigns that increase repeat sales.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🚀</div>
+                    <h3>Brand Strategy</h3>
+                    <p>Build a memorable brand customers trust.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="section gray hidden" id="results">
+        <div class="container">
+            <h2>Real Results</h2>
+            <p class="section-text">Helping businesses grow every month.</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <h3>+280%</h3>
+                    <p>Revenue increase in only six months after launching a new marketing strategy.</p>
+                    <span>Sarah Wilson<br>E-Commerce Founder</span>
+                </div>
+                <div class="testimonial">
+                    <h3>4.9★</h3>
+                    <p>Outstanding communication and amazing results from day one.</p>
+                    <span>Michael Carter<br>Startup CEO</span>
+                </div>
+                <div class="testimonial">
+                    <h3>150+</h3>
+                    <p>Businesses trusted NorthPeak Digital to build their online presence.</p>
+                    <span>Global Clients</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section class="section hidden" id="pricing">
+        <div class="container">
+            <h2>Simple Pricing</h2>
+            <p class="section-text">Choose a plan that fits your business.</p>
+            
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Starter</h3>
+                    <div class="price">₹9,999</div>
+                    <ul>
+                        <li>✔ Responsive Landing Page</li>
+                        <li>✔ Basic SEO Setup</li>
+                        <li>✔ Contact Form</li>
+                        <li>✔ Email Support</li>
+                    </ul>
+                    <button type="button" class="plan-btn">Choose Plan</button>
+                </div>
+                <div class="price-card featured">
+                    <div class="popular">Most Popular</div>
+                    <h3>Growth</h3>
+                    <div class="price">₹24,999</div>
+                    <ul>
+                        <li>✔ Business Website</li>
+                        <li>✔ Advanced SEO</li>
+                        <li>✔ Google Ads Setup</li>
+                        <li>✔ Performance Reports</li>
+                        <li>✔ Priority Support</li>
+                    </ul>
+                    <button type="button" class="plan-btn">Choose Plan</button>
+                </div>
+                <div class="price-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <ul>
+                        <li>✔ Unlimited Pages</li>
+                        <li>✔ Complete Marketing</li>
+                        <li>✔ Dedicated Team</li>
+                        <li>✔ Monthly Strategy Calls</li>
+                        <li>✔ Premium Support</li>
+                    </ul>
+                    <button type="button" class="plan-btn">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section gray hidden" id="contact">
+        <div class="container">
+            <h2>Let's Build Something Amazing</h2>
+            <p class="section-text">Tell us about your project.</p>
+            
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required>
+                    <small class="error" id="nameError"></small>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" name="email" placeholder="Email Address" autocomplete="email" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" name="message" rows="6" placeholder="Tell us about your project..." required></textarea>
+                    <small class="error" id="messageError"></small>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="successMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container footer">
+            <div>
+                <h3>NorthPeak Digital</h3>
+                <p>Helping businesses grow through modern digital experiences.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="socials">
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+        <div class="copyright">
+
+<p>
+© 2026 NorthPeak Digital. All Rights Reserved.
+</p>
+
+<p class="training-credit">
+
+Built for 
+<a href="https://digitalheroesco.com" target="_blank">
+Digital Heroes Training Task
+</a>
+
+</p>
+
+</div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
